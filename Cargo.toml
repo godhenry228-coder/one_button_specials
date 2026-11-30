@@ -2,7 +2,7 @@
 name = "one_button_specials"
 version = "0.1.0"
 authors = []
-edition = "2021"
+edition = "2018"
 
 [package.metadata.skyline]
 titleid = "01006A800016E000"
